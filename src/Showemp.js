@@ -15,7 +15,7 @@ function Showemp()
                 setEmp(res.data);
 
             });
-    }, [id]);
+    }, [id,navigate]);
 
   
 

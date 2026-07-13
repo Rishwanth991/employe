@@ -19,6 +19,7 @@ function App() {
         <Route path="/viewall" element={<Viewall/>}/>
         <Route path="/viewone/:id" element={<ViewOne/>}/>
         <Route path="/mod/:id" element={<Modemp/>}/>
+        <Route path="/Addemp"element={<Addemp/>}/>
         <Route path="/showemp/:id" element={<Showemp/>}/> 
         
         

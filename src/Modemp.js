@@ -14,7 +14,7 @@ function Modemp()
             console.log(res.data)
             setStd(res.data);
         })
-    },[]);
+    },[id]);
     const Updatestd=(e)=>
     {
         e.preventDefault();

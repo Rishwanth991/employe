@@ -1,14 +1,14 @@
 import {useState} from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import axios from 'axios';
 
 function Addemp()
 
 {
-    const saveEmp=()=>{
+   
         alert("Employee Added");
-    }
-    const navigate=useNavigate();
+    
+   
     const[emp,setEmp]=useState({
         "id":0,
         "ename":"",

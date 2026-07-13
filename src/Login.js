@@ -19,7 +19,7 @@ function Login() {
             .catch((err) => {
                 console.log(err);
             });
-    }, [ch]);
+    }, [ch,setCh]);
 
     function logincheck() {
 

@@ -17,7 +17,7 @@ function Viewone()
             console.log(res);
             setEmp(res.data);
         });
-}, [id]);
+}, [id,navigate]);
     
     
 
